@@ -3,7 +3,7 @@ extends Node
 
 signal changed
 
-const REPO = "" # The GitHub repository, as "owner/name". Nothing is checked while this is empty.
+const REPO = "Heilsfir/mtg-tournament-manager" # The GitHub repository, as "owner/name". Nothing is checked while this is empty.
 const LATEST_URL = "https://api.github.com/repos/%s/releases/latest" % REPO
 const APK_PATH = "user://update.apk"
 

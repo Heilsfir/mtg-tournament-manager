@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Terningen Drafts"
+config/version="1.1.0"
 run/main_scene="res://Scene/Menu.tscn"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="Godot/app_userdata/MTG_Turnement"
@@ -22,6 +23,7 @@ config/icon="res://icon.png"
 
 PlayerList="*res://script/players.gd"
 RoundTimer="*res://script/round_timer.gd"
+Updater="*res://script/updater.gd"
 SceneSwitcher="*res://script/SceneSwitcher.gd"
 
 [display]

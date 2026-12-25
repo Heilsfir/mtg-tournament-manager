@@ -52,6 +52,13 @@ Drafts"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="UpdateButton" type="Button" parent="SafeArea/Layout"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+focus_mode = 0
+
 [node name="ResumeButton" type="Button" parent="SafeArea/Layout"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 150)
@@ -84,10 +91,15 @@ focus_mode = 0
 theme_override_font_sizes/font_size = 34
 text = "Past drafts"
 
-[node name="Space" type="Control" parent="SafeArea/Layout"]
+[node name="VersionLabel" type="Label" parent="SafeArea/Layout"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 60)
 layout_mode = 2
+theme_type_variation = &"MutedLabel"
+horizontal_alignment = 1
+vertical_alignment = 1
 
+[connection signal="pressed" from="SafeArea/Layout/UpdateButton" to="." method="_on_update_button_pressed"]
 [connection signal="pressed" from="SafeArea/Layout/ResumeButton" to="." method="_on_resume_button_pressed"]
 [connection signal="pressed" from="SafeArea/Layout/NewDraftButton" to="." method="_on_new_draft_button_pressed"]
 [connection signal="pressed" from="SafeArea/Layout/PlayerButton" to="." method="_on_player_button_pressed"]
